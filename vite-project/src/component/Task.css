@@ -1,0 +1,123 @@
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #010f24;
+    color: white;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #b1b18a;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-box,
+.filters {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.input-box input,
+.input-box select,
+.filters input,
+.filters select {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #22c55e;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.task-table th,
+.task-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #475569;
+}
+
+.task-table th {
+    background: #475569;
+}
+
+.task-table tr:hover {
+    background: #3b4d63;
+}
+
+.completed-row td {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.priority {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority.high {
+    background: #ef4444;
+    color: white;
+}
+
+.priority.medium {
+    background: #eab308;
+    color: black;
+}
+
+.priority.low {
+    background: #22c55e;
+    color: white;
+}
+
+.actions svg {
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.actions svg:hover {
+    transform: scale(1.1);
+}
+
+.no-task {
+    text-align: center;
+    color: #cbd5e1;
+}
